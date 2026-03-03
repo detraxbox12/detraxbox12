@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hello everybody! I'm Carlos Cantillo
 
-<!--
-**detraxbox12/detraxbox12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer in progress  
+🚀 COO & Founder of Trulivers  
+🌐 Focused on Web Application Development  
 
-Here are some ideas to get you started:
+I’m passionate about building digital solutions that solve real problems.  
+Currently learning and improving my skills in software development, backend logic, and web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 I’m currently working on:
+- Web development projects
+- Improving my programming logic
+- Building and scaling Trulivers (a vocational guidance app)
+
+🌱 I’m currently learning:
+- Python
+- Git & GitHub
+- Software architecture basics
+
+💬 Ask me about:
+- Startups
+- Web apps
+- Entrepreneurship
+- Logistics & digital business
+
+⚡ Fun fact:
+I love riding my motorcycle, going to church, and working hard to achieve my goals.
+
+📫 Let's connect and build something amazing!
